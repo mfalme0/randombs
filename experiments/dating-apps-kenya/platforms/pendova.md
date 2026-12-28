@@ -28,7 +28,7 @@ Paid options listed in Pendova's FAQ include **Pendova Premium, Boost, Spotlight
 ### Recorded activity
 
 - **7 Likes.**
-- **No confirmed matches or conversations.**
+- **0 matches and no conversations.**
 
 ### Incoming likes
 
@@ -61,7 +61,7 @@ This can be documented as an observed source of friction. It does not, by itself
 
 ## Interpretation
 
-Pendova recorded the highest Like count in the experiment, but no confirmed matches or conversations, and also attracted some of the strongest usability criticisms. This contrast is one of the most interesting findings: higher engagement on one metric does not necessarily mean a better overall user experience.
+Pendova recorded the highest Like count in the experiment, but no matches or conversations, and also attracted some of the strongest usability criticisms. This contrast is one of the most interesting findings: higher engagement on one metric does not necessarily mean a better overall user experience.
 
 > [!IMPORTANT]
 > **Privacy:** No screenshots of other users' profiles, names or messages are published here. Future screenshots of in-app processes will be shared only with identifying details removed.

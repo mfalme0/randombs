@@ -65,11 +65,11 @@ The final recorded Like totals were:
 | Platform | Likes received | Confirmed matches | Other interactions |
 |---|:---:|:---:|---|
 | **Tinder** | 5 | 1 | No additional conversation total confirmed |
-| **Bumble** | 3 | Not confirmed | Not confirmed |
+| **Bumble** | 3 | 0 | No conversations |
 | **Pendova** | 7 | 0 | No conversations |
 | **Boo** | 3 | Not confirmed | 2 conversations initiated independently of Likes; 1 additional connection reported, relationship to those conversations unclear |
 
-Across the four platforms, this gives **18 recorded Likes** and **one confirmed match**, on Tinder. Pendova recorded the most Likes but no confirmed matches or conversations. Boo also had two conversations initiated independently of its incoming Likes. These figures should not be combined into a single “success” count: Likes, matches, connections and conversations measure different things.
+Across the four platforms, this gives **18 recorded Likes** and **one confirmed match**, on Tinder. Pendova recorded the most Likes but no matches or conversations, and Bumble also had no matches or conversations. Boo had two conversations initiated independently of its incoming Likes. These figures should not be combined into a single “success” count: Likes, matches, connections and conversations measure different things.
 
 > [!TIP]
 > **The main impression:** Engagement, perceived profile quality, meaningful interaction and user experience are not the same thing. Pendova recorded the most Likes, while Tinder and Bumble were assessed as having more physically attractive profiles and Boo and Pendova as average — the main point was that there were more attractive people on Tinder and Bumble. Boo generated two independently initiated conversations. Each platform presented different strengths and frustrations.
@@ -271,7 +271,7 @@ The user preferred the profile pool on Tinder and Bumble, where there were more 
 
 ### Likes are not conversations
 
-Pendova recorded seven Likes with no confirmed matches or conversations, while Boo recorded three Likes and two conversations initiated independently of those Likes. A platform's usefulness cannot be judged from incoming Likes alone.
+Pendova recorded seven Likes with no matches or conversations, and Bumble recorded three Likes with no matches or conversations, while Boo recorded three Likes and two conversations initiated independently of those Likes. A platform's usefulness cannot be judged from incoming Likes alone.
 
 ### Engagement is not satisfaction
 
@@ -304,7 +304,7 @@ These are product hypotheses informed by a small first-hand investigation. They 
 
 The four platforms demonstrate that engagement, perceived profile quality, meaningful interaction and user experience are not the same thing.
 
-Pendova recorded the most Likes, but no confirmed matches or conversations. Tinder and Bumble were assessed as having more physically attractive profiles, with Boo and Pendova assessed as average — the main point was that there were more attractive people on Tinder and Bumble. Boo produced two conversations initiated independently of incoming Likes. Pendova's mandatory explanation and Boo's multi-page flow stood out for different kinds of deletion friction, while Tinder and Bumble had short, clear deletion flows.
+Pendova recorded the most Likes, but no matches or conversations, and Bumble also recorded no matches or conversations. Tinder and Bumble were assessed as having more physically attractive profiles, with Boo and Pendova assessed as average — the main point was that there were more attractive people on Tinder and Bumble. Boo produced two conversations initiated independently of incoming Likes. Pendova's mandatory explanation and Boo's multi-page flow stood out for different kinds of deletion friction, while Tinder and Bumble had short, clear deletion flows.
 
 None of these observations is enough to declare a universal winner. The experiment was limited in duration, geography, sample size and exposure data. Nevertheless, it provides a useful first-hand account of how these apps behaved for one user in the Kenyan market during December 2026.
 

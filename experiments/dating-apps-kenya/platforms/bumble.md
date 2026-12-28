@@ -35,7 +35,7 @@ On free Bumble, incoming likes appear as a blurred stack or grid. Upgrading to P
 ### Recorded activity
 
 - **3 Likes.**
-- Match and conversation totals not confirmed.
+- **0 matches and no conversations.**
 
 ### Incoming likes
 
@@ -52,7 +52,7 @@ On free Bumble, incoming likes appear as a blurred stack or grid. Upgrading to P
 
 ## Interpretation
 
-Bumble's recorded Like total was lower than Tinder's and Pendova's in this experiment. Like Tinder, it paired a larger, more attractive-feeling profile pool with a clear, short deletion flow and a paywall placed specifically at the point where you want to see who liked you.
+Bumble's recorded Like total was lower than Tinder's and Pendova's in this experiment, and none of those three Likes became a match or conversation. Like Tinder, it paired a more attractive-feeling profile pool with a clear, short deletion flow and a paywall placed specifically at the point where you want to see who liked you.
 
 The profile-quality assessment is subjective; the blurred-likes design and the deletion flow are direct observations.
 
