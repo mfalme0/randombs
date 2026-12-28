@@ -28,7 +28,6 @@ The user encountered a swipe limit that prevented both liking and passing on pro
 
 This is worth examining as a product-design and monetisation decision. The exact reset period and the full relationship between the restriction and paid plans would need to be documented before making stronger claims.
 
-
 ## Account deletion
 
 The user described Pendova's deletion process as particularly frustrating. Pendova required the user to select a reason for deleting the account and then provide a written explanation of at least 50 characters.
