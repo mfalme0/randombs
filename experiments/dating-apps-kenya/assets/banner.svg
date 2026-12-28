@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 260" width="1200" height="260" role="img" aria-label="Kenya's Dating Apps: a first-hand investigation, 22-28 December 2026">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="55%" stop-color="#111a33"/>
+      <stop offset="100%" stop-color="#1a1030"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#00e5b0"/>
+      <stop offset="50%" stop-color="#4da3ff"/>
+      <stop offset="100%" stop-color="#ff5c8a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="78%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#4da3ff" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#4da3ff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="260" fill="url(#bg)"/>
+  <rect width="1200" height="260" fill="url(#grid)"/>
+  <rect width="1200" height="260" fill="url(#glow)"/>
+  <rect x="0" y="256" width="1200" height="4" fill="url(#accent)"/>
+
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+    <text x="64" y="72" fill="#00e5b0" font-size="13" font-weight="700" letter-spacing="4">FIRST-HAND PRODUCT INVESTIGATION · KENYA</text>
+    <text x="64" y="138" fill="#f4f7ff" font-size="46" font-weight="800" letter-spacing="-1">Kenya's Dating Apps</text>
+    <text x="64" y="180" fill="#a9b8d6" font-size="18">Tinder · Bumble · Boo · Pendova</text>
+    <text x="64" y="220" fill="#7d8fb3" font-size="13" font-family="Consolas, monospace" letter-spacing="1">22–28 DEC 2026  /  18 LIKES  /  1 CONFIRMED MATCH  /  4 PLATFORMS</text>
+  </g>
+
+  <g transform="translate(770, 52)">
+    <rect x="0" y="0" width="88" height="152" rx="14" fill="#182544" stroke="#4da3ff" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect x="16" y="18" width="56" height="72" rx="8" fill="#4da3ff" fill-opacity="0.18"/>
+    <circle cx="44" cy="46" r="12" fill="#4da3ff" fill-opacity="0.7"/>
+    <path d="M28 82c2-10 9-15 16-15s14 5 16 15" fill="#4da3ff" fill-opacity="0.7"/>
+    <text x="44" y="126" fill="#dbe6ff" font-family="Consolas, monospace" font-size="12" text-anchor="middle">TINDER</text>
+
+    <rect x="106" y="14" width="88" height="152" rx="14" fill="#182544" stroke="#00e5b0" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect x="122" y="32" width="56" height="72" rx="8" fill="#00e5b0" fill-opacity="0.18"/>
+    <circle cx="150" cy="60" r="12" fill="#00e5b0" fill-opacity="0.7"/>
+    <path d="M134 96c2-10 9-15 16-15s14 5 16 15" fill="#00e5b0" fill-opacity="0.7"/>
+    <text x="150" y="140" fill="#dbe6ff" font-family="Consolas, monospace" font-size="12" text-anchor="middle">BUMBLE</text>
+
+    <rect x="212" y="0" width="88" height="152" rx="14" fill="#182544" stroke="#ff5c8a" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect x="228" y="18" width="56" height="72" rx="8" fill="#ff5c8a" fill-opacity="0.18"/>
+    <circle cx="256" cy="46" r="12" fill="#ff5c8a" fill-opacity="0.7"/>
+    <path d="M240 82c2-10 9-15 16-15s14 5 16 15" fill="#ff5c8a" fill-opacity="0.7"/>
+    <text x="256" y="126" fill="#dbe6ff" font-family="Consolas, monospace" font-size="12" text-anchor="middle">BOO</text>
+
+    <rect x="318" y="14" width="88" height="152" rx="14" fill="#182544" stroke="#b785ff" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect x="334" y="32" width="56" height="72" rx="8" fill="#b785ff" fill-opacity="0.18"/>
+    <circle cx="362" cy="60" r="12" fill="#b785ff" fill-opacity="0.7"/>
+    <path d="M346 96c2-10 9-15 16-15s14 5 16 15" fill="#b785ff" fill-opacity="0.7"/>
+    <text x="362" y="140" fill="#dbe6ff" font-family="Consolas, monospace" font-size="12" text-anchor="middle">PENDOVA</text>
+  </g>
+</svg>

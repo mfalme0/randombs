@@ -10,17 +10,24 @@ platforms:
   - Bumble
   - Boo
   - Pendova
+tags:
+  - privacy
 ---
 
 # Kenya's Dating Apps: A First-Hand Investigation
 
+![Kenya's Dating Apps banner](assets/banner.svg)
+
 | | |
 |---|---|
 | **Platforms** | Tinder, Bumble, Boo and Pendova |
-| **Experiment period** | December 2026 |
+| **Experiment period** | 22–28 December 2026 |
 | **Locations** | Naivasha and Kiambaa / Muguga |
+| **Accounts** | Same name, age and photographs across all four |
 | **Status** | Experiment concluded |
 | **Prepared** | 28 December 2026 |
+
+> **At a glance:** 18 recorded Likes · 1 confirmed match · 2 independently initiated Boo conversations · 4 platforms tested
 
 ---
 
@@ -32,10 +39,12 @@ platforms:
 - [Methodology and limitations](methodology.md)
 - [Recorded activity and statistics](statistics.md)
 - [Platform-by-platform observations](#platform-by-platform-observations)
+- [Incoming likes and subscription prompts](#incoming-likes-and-subscription-prompts)
 - [Profile presentation and authenticity](#profile-presentation-and-authenticity)
 - [Monetisation and the free experience](#monetisation-and-the-free-experience)
 - [Passing on profiles and account deletion](#passing-on-profiles-and-account-deletion)
 - [Technical observations: scrcpy](#technical-observations-scrcpy)
+- [How each platform is supposed to work](#how-each-platform-is-supposed-to-work)
 - [Comparative assessment](statistics.md#comparative-assessment)
 - [What the experiment suggests](#what-the-experiment-suggests)
 - [Implications for a future dating platform](#implications-for-a-future-dating-platform)
@@ -62,9 +71,14 @@ The final recorded Like totals were:
 
 Across the four platforms, this gives **18 recorded Likes** and **one confirmed match**, on Tinder. Pendova recorded the most Likes but no confirmed matches or conversations. Boo also had two conversations initiated independently of its incoming Likes. These figures should not be combined into a single “success” count: Likes, matches, connections and conversations measure different things.
 
-> The main impression from the experiment is that engagement, perceived profile quality, meaningful interaction and user experience are not the same thing. Pendova recorded the most Likes, while Tinder and Bumble were assessed as having more physically attractive profiles. Boo generated two independently initiated conversations. Each platform presented different strengths and frustrations.
+> [!TIP]
+> **The main impression:** Engagement, perceived profile quality, meaningful interaction and user experience are not the same thing. Pendova recorded the most Likes, while Tinder and Bumble were assessed as having more physically attractive profiles and Boo and Pendova as average — the main point was that there were more attractive people on Tinder and Bumble. Boo generated two independently initiated conversations. Each platform presented different strengths and frustrations.
 
+> [!NOTE]
 > **Scope note:** This is a personal comparative case study, not a representative survey of Kenyan dating-app users or a controlled test of each platform's algorithm.
+
+> [!IMPORTANT]
+> **Privacy tag:** This investigation is published with both the author's privacy and the privacy of ordinary users on the apps in mind. Any further screenshots of the author using the apps, or of in-app processes, will only be shared with identifying details removed. Other people's profile photographs, names, usernames and messages are not published without consent.
 
 ## Sign-up screens
 
@@ -73,6 +87,7 @@ Screenshots captured during sign-up for Boo, Tinder and Bumble. Pendova is not s
 | Boo | Tinder | Bumble |
 |:---:|:---:|:---:|
 | <img src="boo.png" alt="Boo sign-up screen" width="220"> | <img src="tinder.png" alt="Tinder sign-up screen" width="220"> | <img src="bumble.png" alt="Bumble sign-up screen" width="220"> |
+| <sub>Boo sign-up</sub> | <sub>Tinder sign-up</sub> | <sub>Bumble sign-up</sub> |
 
 ## Purpose and scope
 
@@ -86,7 +101,7 @@ The investigation covered:
 - Matches, connections and conversations.
 - Profile photographs and presentation.
 - Visible Premium membership and monetisation.
-- Free-tier browsing restrictions.
+- Free-tier browsing restrictions and how incoming Likes are shown.
 - Passing on profiles and feedback prompts.
 - Account deletion and exit friction.
 - Screen mirroring behaviour using scrcpy.
@@ -94,7 +109,7 @@ The investigation covered:
 
 ## Methodology and limitations
 
-See [methodology.md](methodology.md) for locations, account setup, important limitations and reporting principles.
+See [methodology.md](methodology.md) for locations, account start dates, profile consistency, important limitations and reporting principles.
 
 ## Recorded activity
 
@@ -102,10 +117,25 @@ See [statistics.md](statistics.md) for final recorded figures, totals, the compa
 
 ## Platform-by-platform observations
 
-- [4.1 Tinder](platforms/tinder.md)
-- [4.2 Bumble](platforms/bumble.md)
-- [4.3 Boo](platforms/boo.md)
-- [4.4 Pendova](platforms/pendova.md)
+| Platform | Notes |
+|---|---|
+| [4.1 Tinder](platforms/tinder.md) | Likes, 1 match, incoming-like visibility, attractive profile pool, deletion |
+| [4.2 Bumble](platforms/bumble.md) | Likes, blurred incoming likes, attractive profile pool, deletion |
+| [4.3 Boo](platforms/boo.md) | Likes, 2 conversations, finite swipes, passing prompt, deletion |
+| [4.4 Pendova](platforms/pendova.md) | 7 Likes, face in like notifications, swipe limit, deletion |
+
+## Incoming likes and subscription prompts
+
+What a free user can see before paying differed sharply between the four apps:
+
+| Platform | What incoming likes showed |
+|---|:---:|
+| **Tinder** | The age of people who had liked you |
+| **Bumble** | Just a blur, plus whether the person had been recently online |
+| **Boo** | The name; Boo also showed everyone who had interacted with you and everyone you had interacted with, though their faces were blurred on that page |
+| **Pendova** | The face in like notifications, but blurred inside the app |
+
+On **Bumble and Tinder**, subscriptions were not forced in your face during ordinary swiping. Prompts appeared when you pressed Super Like or were likely to exhaust your like swipes, and they really reared their head when you went to view your likes — that is how they get you.
 
 ## Profile presentation and authenticity
 
@@ -132,19 +162,12 @@ This raises questions about authenticity and verification:
 
 A photograph that looks AI-generated should not automatically be labelled as synthetic. Visual suspicion is not proof. The report should distinguish between fully generated images, AI-assisted editing, ordinary retouching and photographs that simply look unusual.
 
-### Duck-face poses
+### Duck-face poses and butt-focused photographs
 
-During browsing, the user estimated that approximately 60% of profiles displayed duck-face poses.
+The user observed that duck-face poses and two or more butt-focused photographs were prevalent in a substantial amount of profiles across the apps.
 
-It may reflect common selfie conventions and social-media presentation habits, but the experiment did not establish why people choose these poses.
-
-### Butt-focused photographs
-
-The user also estimated that at least 70% of profiles viewed contained two or more butt-focused photographs.
-
-The observation may be useful in discussing how profile photographs are curated and how people signal attractiveness, confidence, sexuality or lifestyle. However, the intent behind an individual photograph cannot be reliably inferred from the image alone.
-
-> **Estimate caveat:** These figures are subjective estimates based on browsing and were not produced through a formal sampling or counting process. They should not be interpreted as representative statistics for Kenyan dating-app users.
+> [!WARNING]
+> **Observation caveat:** This is a subjective browsing observation, not a measured statistic or a formal sample of Kenyan dating profiles. It may reflect common selfie conventions and social-media presentation habits, but the experiment did not establish why people choose these photographs, and the intent behind an individual image cannot be reliably inferred from it.
 
 ### Lifestyle signalling
 
@@ -166,6 +189,8 @@ This is worth recording, but it is not a subscriber-rate comparison. The apps ma
 
 Pendova's swipe limit affected both Likes and Passes. This is a notable design choice because passing on a profile is part of ordinary discovery, not simply an optional premium interaction.
 
+Boo also had a finite number of swipes, which could be replenished by buying Boo Infinity or by answering the question of the day.
+
 A fair comparison would need to document:
 
 - The number of free actions allowed.
@@ -186,16 +211,16 @@ The ability to reject a profile and the ability to leave a platform are both par
 
 ### Passing on a profile
 
-No mandatory reason or written explanation for passing on a profile was confirmed during the investigation.
+A passing-on-profile prompt appeared once on Boo during a session of heavy left-swiping. It did not show up anywhere else, and no mandatory reason or written explanation for passing on a profile was confirmed on any of the four apps.
 
 ### Deleting an account
 
-Two deletion experiences stood out:
-
-- **Pendova:** Required the user to select a reason for deleting the account and then provide a written explanation of at least 50 characters.
-- **Boo:** Presented multiple pages before deletion could be completed, although the buttons were clearly labelled.
-
-The user also described Tinder and Bumble's deletion experiences as frustrating, but the precise steps and evidence were not captured in the available notes.
+| Platform | Deletion experience |
+|---|---|
+| **Tinder** | Up to two pages: a reason step where giving a reason was not required, then a confirmation page asking whether the user truly wanted to delete. The user described this as great. |
+| **Bumble** | Up to two pages: a reason step where giving a reason was not required, then a confirmation page asking whether the user truly wanted to delete. The user described this as great. |
+| **Boo** | Multiple pages, with clearly labelled buttons and no reason required. |
+| **Pendova** | Required the user to select a reason for deleting the account and then provide a written explanation of at least 50 characters; described as particularly frustrating. |
 
 Account deletion should be secure and deliberate, but the process should also be clear and proportionate. A confirmation step can prevent accidental deletion. Repeated steps or mandatory explanations may create friction.
 
@@ -216,9 +241,21 @@ Observed behaviour:
 
 One possible explanation is that Boo and Pendova use Android screen-capture restrictions such as secure-window flags. A compatibility issue is another possibility. The cause was not verified.
 
+> [!CAUTION]
 > This behaviour should not be described as a confirmed security vulnerability. It may be a deliberate privacy or content-protection measure.
 
 Any further security testing should be limited to accounts and systems the tester is authorised to assess. A legitimate bug-bounty finding would need to demonstrate an in-scope security impact, not merely an inability to mirror an app's screen.
+
+## How each platform is supposed to work
+
+The sections below combine **sourced product background** (how each app describes or is documented as working) with **the user's first-hand observations**. Sources are linked in each platform file; product descriptions are not treated as proof of how the recommendation algorithms actually behave in Kenya.
+
+| Platform | Core design | First-hand notes |
+|---|---|---|
+| [Tinder](platforms/tinder.md) | Location-based swipe deck; mutual Likes create a match; Gold/Platinum unlock the Likes You grid and unlimited Likes | More attractive people; shows the age of people who liked you; subscription prompts appear when viewing likes |
+| [Bumble](platforms/bumble.md) | Swipe to match, historically women-first messaging (evolved in August 2026); Premium unlocks the full Liked You list | More attractive people; incoming likes shown as a blur plus recently-online status |
+| [Boo](platforms/boo.md) | Personality/quiz-based matching plus interest communities; free daily soul cap, Boo Infinity for unlimited loves | Names shown for likes; finite swipes replenished via Boo Infinity or question of the day |
+| [Pendova](platforms/pendova.md) | Swipe, match and chat, with WhatsApp number unlocking and paid Premium, Boost and Spotlight features | Most Likes but no matches or conversations; face shown in like notifications, blurred in-app |
 
 ## Comparative assessment
 
@@ -230,7 +267,7 @@ The strongest finding is not that one app is definitively better than the others
 
 ### Attraction is not engagement
 
-The user preferred the profile pool on Tinder and Bumble, but Pendova generated the highest number of incoming Likes. Those are different measures.
+The user preferred the profile pool on Tinder and Bumble, where there were more physically attractive people; Boo and Pendova were assessed as average. Pendova, however, generated the highest number of incoming Likes. Those are different measures.
 
 ### Likes are not conversations
 
@@ -242,11 +279,11 @@ Pendova generated the highest Like count but also drew the strongest criticism a
 
 ### Monetisation is not proof of value
 
-More visible Premium memberships may indicate stronger paid-feature visibility or a different user mix. It does not establish subscriber penetration or better outcomes.
+More visible Premium memberships may indicate stronger paid-feature visibility or a different user mix. It does not establish subscriber penetration or better outcomes. On Tinder and Bumble, the subscription prompt shows up most pointedly exactly when you want to see who liked you.
 
 ### User autonomy matters
 
-Passing on profiles and deleting an account should be straightforward. Platforms may collect feedback or require confirmation, but those processes should be proportionate and transparent.
+Passing on profiles and deleting an account should be straightforward. Tinder and Bumble show that a short, clear deletion flow with a confirmation step is workable; Pendova's mandatory written explanation and Boo's multi-page flow create more friction.
 
 ## Implications for a future dating platform
 
@@ -267,9 +304,9 @@ These are product hypotheses informed by a small first-hand investigation. They 
 
 The four platforms demonstrate that engagement, perceived profile quality, meaningful interaction and user experience are not the same thing.
 
-Pendova recorded the most Likes, but no confirmed matches or conversations. Tinder and Bumble were assessed as having more physically attractive profiles. Boo produced two conversations initiated independently of incoming Likes. Pendova and Boo also stood out for different kinds of friction in their account deletion experiences.
+Pendova recorded the most Likes, but no confirmed matches or conversations. Tinder and Bumble were assessed as having more physically attractive profiles, with Boo and Pendova assessed as average — the main point was that there were more attractive people on Tinder and Bumble. Boo produced two conversations initiated independently of incoming Likes. Pendova's mandatory explanation and Boo's multi-page flow stood out for different kinds of deletion friction, while Tinder and Bumble had short, clear deletion flows.
 
-None of these observations is enough to declare a universal winner. The experiment was limited in duration, geography, sample size and consistency of account history. Nevertheless, it provides a useful first-hand account of how these apps behaved for one user in the Kenyan market during December 2026.
+None of these observations is enough to declare a universal winner. The experiment was limited in duration, geography, sample size and exposure data. Nevertheless, it provides a useful first-hand account of how these apps behaved for one user in the Kenyan market during December 2026.
 
 The most useful question is therefore not simply, “Which app got the most Likes?”
 
