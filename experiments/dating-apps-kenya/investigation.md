@@ -57,7 +57,7 @@ The final recorded Like totals were:
 | **Tinder** | 5 | 1 | No additional conversation total confirmed |
 | **Bumble** | 3 | Not confirmed | Not confirmed |
 | **Pendova** | 7 | 0 | No conversations |
-| **Boo** | 3 | Not confirmed | 2 conversations initiated independently of Likes |
+| **Boo** | 3 | Not confirmed | 2 conversations initiated independently of Likes; 1 additional connection reported, relationship to those conversations unclear |
 
 Across the four platforms, this gives **18 recorded Likes** and **one confirmed match**, on Tinder. Pendova recorded the most Likes but no confirmed matches or conversations. Boo also had two conversations initiated independently of its incoming Likes. These figures should not be combined into a single “success” count: Likes, matches, connections and conversations measure different things.
 
@@ -102,6 +102,14 @@ See [statistics.md](statistics.md) for final recorded figures, totals, the compa
 
 A recurring theme during browsing was the way users present themselves through photographs.
 
+It is worth keeping three separate concepts distinct:
+
+- **Profile attractiveness:** The user's personal assessment of the profiles encountered.
+- **Image authenticity:** Whether a photograph genuinely represents the person.
+- **Identity verification:** Whether the account belongs to the person claiming to own it.
+
+These are three different issues. A verified account does not automatically mean every photograph is authentic.
+
 ### AI-generated or AI-altered photographs
 
 The user repeatedly encountered profile photographs that appeared to be AI-generated or heavily AI-enhanced across the four apps and across two locations, Naivasha and Kiambaa / Muguga.
@@ -117,17 +125,17 @@ A photograph that looks AI-generated should not automatically be labelled as syn
 
 ### Duck-face poses
 
-The user observed that a noticeable majority of profiles viewed across the apps used duck-face poses.
+During browsing, the user estimated that approximately 60% of profiles displayed duck-face poses.
 
-This is a personal observation rather than a measured population statistic. It may reflect common selfie conventions and social-media presentation habits, but the experiment did not establish why people choose these poses.
+It may reflect common selfie conventions and social-media presentation habits, but the experiment did not establish why people choose these poses.
 
 ### Butt-focused photographs
 
-The user observed that a noticeable majority of profiles viewed had two or more butt-focused photographs.
-
-This is also a subjective browsing observation. It should not be presented as a verified percentage of Kenyan dating profiles.
+The user also estimated that at least 70% of profiles viewed contained two or more butt-focused photographs.
 
 The observation may be useful in discussing how profile photographs are curated and how people signal attractiveness, confidence, sexuality or lifestyle. However, the intent behind an individual photograph cannot be reliably inferred from the image alone.
+
+> **Estimate caveat:** These figures are subjective estimates based on browsing and were not produced through a formal sampling or counting process. They should not be interpreted as representative statistics for Kenyan dating-app users.
 
 ### Lifestyle signalling
 
@@ -169,17 +177,13 @@ The ability to reject a profile and the ability to leave a platform are both par
 
 ### Passing on a profile
 
-Pendova's reported requirement to select a reason and write at least 50 characters turns a simple pass into a more involved process.
-
-The app may have legitimate reasons for collecting feedback, such as improving recommendations or understanding user behaviour. The experiment did not establish how the information is used.
-
-The key usability question is whether users should have to justify a routine decision not to pursue a match.
+No mandatory reason or written explanation for passing on a profile was confirmed during the investigation.
 
 ### Deleting an account
 
 Two deletion experiences stood out:
 
-- **Pendova:** Required a selected reason and a written explanation of at least 50 characters.
+- **Pendova:** Required the user to select a reason for deleting the account and then provide a written explanation of at least 50 characters.
 - **Boo:** Presented multiple pages before deletion could be completed, although the buttons were clearly labelled.
 
 The user also described Tinder and Bumble's deletion experiences as frustrating, but the precise steps and evidence were not captured in the available notes.

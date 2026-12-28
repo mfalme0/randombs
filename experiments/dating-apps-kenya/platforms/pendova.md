@@ -1,7 +1,7 @@
 ---
 title: Pendova
 status: concluded
-started: 2026-12-22
+started: unknown (added during the experiment)
 ended: 2026-12-28
 category: product-investigation
 location: Kenya
@@ -30,13 +30,11 @@ This is worth examining as a product-design and monetisation decision. The exact
 
 ## Passing on profiles
 
-The user reported that Pendova required a reason to be selected when passing on a profile, followed by a written explanation of at least 50 characters.
-
-This creates a multi-step interaction for a basic pass action. It may collect more detailed feedback, but the purpose and use of that feedback have not been established.
+No mandatory reason or written explanation for passing on a profile was confirmed during the investigation.
 
 ## Account deletion
 
-The user described Pendova's deletion process as particularly frustrating. The reported process required selecting a reason and then providing a written explanation of at least 50 characters.
+The user described Pendova's deletion process as particularly frustrating. Pendova required the user to select a reason for deleting the account and then provide a written explanation of at least 50 characters.
 
 This can be documented as an observed source of friction. It does not, by itself, establish the platform's intention or prove that the process is designed to prevent users from leaving.
 

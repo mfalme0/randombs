@@ -28,6 +28,4 @@ platforms:
 | [platforms/boo.md](platforms/boo.md) | Boo observations |
 | [platforms/pendova.md](platforms/pendova.md) | Pendova observations |
 
-Screenshots and supporting material belong in `evidence/`.
-
 [Back to randombs](../../README.md)

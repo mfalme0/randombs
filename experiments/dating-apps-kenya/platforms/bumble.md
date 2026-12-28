@@ -1,7 +1,7 @@
 ---
 title: Bumble
 status: concluded
-started: 2026-12-22
+started: 2026-10 (original account; restarted in December, exact date not recorded)
 ended: 2026-12-28
 category: product-investigation
 location: Kenya

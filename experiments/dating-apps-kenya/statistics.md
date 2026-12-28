@@ -31,8 +31,11 @@ platforms:
 - **1 confirmed match**, on Tinder.
 - **2 conversations** initiated on Boo, independently of the three Likes received there.
 - **No confirmed matches or conversations** on Pendova, despite seven Likes.
+- **1 additional connection reported on Boo**; the notes do not establish whether it was separate from the two conversations, so it is not counted as a third conversation or an additional match.
 
 > Boo's two conversations must not be described as conversations resulting from its Likes. They were initiated separately.
+
+> The experiment did not record a fixed number of profiles viewed per platform. Consequently, the incoming Like counts cannot be compared as engagement rates or used to determine which platform had the highest probability of generating a match.
 
 ## What the numbers suggest — and what they do not
 
@@ -56,7 +59,7 @@ The following is a summary of the user's experience, not an objective ranking of
 | **Profile attractiveness assessment** | Higher | Higher | Lower | Lower |
 | **Visible Premium membership** | No comparative count | No comparative count | No comparative count | Appeared higher |
 | **Notable free-tier restriction** | Not established in notes | Not established in notes | Not established in notes | Swipe limit affected Likes and Passes |
-| **Deletion experience** | Described as frustrating; details not recorded | Described as frustrating; details not recorded | Multiple pages | Mandatory reason and 50-character explanation |
+| **Deletion experience** | Described as frustrating; details not recorded | Described as frustrating; details not recorded | Multiple pages | Selected reason and written explanation of at least 50 characters |
 | **scrcpy display** | Normal | Normal | Black screen | Black screen |
 
 “Higher” and “Lower” in the profile-attractiveness row refer only to the user's personal assessment during this experiment.
@@ -72,8 +75,8 @@ The following is a summary of the user's experience, not an objective ranking of
 | Boo had 2 conversations initiated independently of Likes | **User clarification** |
 | Pendova appeared to show more Premium users | **User's visual observation**; not a subscriber-rate measurement |
 | Tinder and Bumble had more physically attractive profiles | **User's subjective assessment** |
-| Pendova required a selected reason and a 50-character written explanation when passing | **User-reported experience** |
+| Pendova required the user to select a reason for deleting the account and then provide a written explanation of at least 50 characters | **User-reported experience** |
 | Boo used a multi-page deletion flow with clearly labelled buttons | **User-reported experience** |
 | Boo and Pendova showed black screens in scrcpy; Tinder and Bumble displayed normally | **User-reported technical observation** |
-| A noticeable majority of profiles used duck-face poses | **User's observation**; not a representative statistic |
-| A noticeable majority of profiles had two or more butt-focused photographs | **User's observation**; not a representative statistic |
+| Approximately 60% of profiles used duck-face poses | **User's rough personal estimate**; not a measured or representative statistic |
+| At least 70% of profiles had two or more butt-focused photographs | **User's rough personal estimate**; not a measured or representative statistic |

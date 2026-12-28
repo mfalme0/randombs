@@ -18,16 +18,20 @@ platforms:
 
 ## Locations
 
-Testing and profile observations took place across Naivasha and Kiambaa / Muguga. Kiambaa and Muguga were treated as one nearby region for some observations, given their close geographic proximity. The most recent controlled comparison was focused around Kiambaa / Muguga.
+Testing and profile observations took place across Naivasha and Kiambaa / Muguga. For some comparisons, Kikuyu, Kiambaa and Muguga were treated as one nearby region given their close geographic proximity; observations were not collected under identical conditions across all three areas. The most recent controlled comparison was focused around Kiambaa / Muguga.
 
 ## Accounts and profile consistency
 
-- Tinder and Boo accounts were created on 22 December 2026.
-- The original Bumble account had been created in October, used for approximately one week with different photographs, and then deleted. It had no reported activity during that earlier period.
-- Bumble was restarted using the standardised photographs and biography for the comparison.
-- Tinder, Boo and the restarted Bumble account used the same baseline photographs and biography, including a photograph with the user's cat.
-- The new Bumble profile was aligned with the Tinder and Boo profile, including photograph order.
-- Pendova was added during the experiment. The available notes do not confirm that its profile setup was identical in every respect.
+The overall investigation period was 22–28 December 2026. The four platforms were not all used from the same start date:
+
+- **Tinder:** Account created on 22 December 2026.
+- **Boo:** Account created on 22 December 2026.
+- **Bumble:** The original account had been created in October, used for approximately one week with different photographs, and then deleted. It had no reported activity during that earlier period. Bumble was restarted during the December comparison using the standardised photographs and biography; the exact restart date was not recorded.
+- **Pendova:** Added during the experiment; the exact start date was not recorded. The available notes do not confirm that its profile setup was identical in every respect.
+
+Tinder, Boo and the restarted Bumble account used the same baseline photographs and biography, including a photograph with the user's cat.
+
+The new Bumble profile was aligned with the Tinder and Boo profile, including photograph order.
 - No paid features were reported as being used during the experiment.
 
 ## Important limitations
@@ -37,6 +41,8 @@ Testing and profile observations took place across Naivasha and Kiambaa / Muguga
 The platforms may have had different account ages, exposure periods, local user populations, recommendation systems and levels of activity. The original Bumble account history also differs from the restarted account. The number of people who viewed each profile is unknown.
 
 The recorded Likes do not establish how many unique people saw the profile, how many profiles were passed, how many Likes were mutually matched, or how many interactions led to dates.
+
+The experiment did not record a fixed number of profiles viewed per platform. Consequently, the incoming Like counts cannot be compared as engagement rates or used to determine which platform had the highest probability of generating a match.
 
 The profile-quality observations are subjective. Estimates about the frequency of particular poses or photograph types were based on browsing, not a representative sample with a formal counting protocol.
 
