@@ -1,17 +1,28 @@
 # randombs
 
-**Read this first:** [Kenya's Dating Apps: A First-Hand Investigation](kenyan_dating_apps_investigation.md)
+A collection of personal experiments, technical investigations, product research and occasionally questionable rabbit holes.
 
-A first-hand comparison of Tinder, Bumble, Boo and Pendova in Kenya — December 2026.
+This repository documents things I test, things I break, things I investigate and things I find interesting enough to document.
 
----
+**Read first:** [Kenyan Dating App Investigation](experiments/dating-apps-kenya/README.md)
 
-This is where I do random BS: research, write-ups, experiments, notes, and whatever else I feel like throwing onto this GitHub repo. No grand master plan.
+## What you'll find here
 
-## What's here
+- **Experiments:** First-hand tests and observations.
+- **Technical research:** Systems, infrastructure, software and security investigations.
+- **Product investigations:** Reviews and comparisons based on actual usage.
+- **Data and observations:** Statistics, methodologies and findings.
+- **Documented rabbit holes:** Investigations that started with a simple question and went considerably further.
 
-| File | What it is |
-|---|---|
-| [kenyan_dating_apps_investigation.md](kenyan_dating_apps_investigation.md) | First-hand investigation of four dating apps in Kenya |
+## Approach
 
-More random BS to come.
+I aim to distinguish between:
+
+- **Observed:** Directly experienced or measured.
+- **Assessed:** Personal opinions and evaluations.
+- **Hypothesised:** Possible explanations that have not been verified.
+- **Verified:** Findings supported by repeatable tests or reliable evidence.
+
+This is a living research repository. Findings may change as experiments continue and more evidence becomes available.
+
+**Not everything here is a formal scientific study. Everything should be traceable to its source and methodology where possible.**

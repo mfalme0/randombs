@@ -1,3 +1,17 @@
+---
+title: Kenyan Dating App Investigation
+status: concluded
+started: 2026-12-22
+ended: 2026-12-28
+category: product-investigation
+location: Kenya
+platforms:
+  - Tinder
+  - Bumble
+  - Boo
+  - Pendova
+---
+
 # Kenya's Dating Apps: A First-Hand Investigation
 
 | | |
@@ -13,20 +27,20 @@
 ## Contents
 
 - [Executive summary](#executive-summary)
-- [1. Purpose and scope](#1-purpose-and-scope)
-- [2. Methodology and limitations](#2-methodology-and-limitations)
-- [3. Recorded activity](#3-recorded-activity)
-- [4. Platform-by-platform observations](#4-platform-by-platform-observations)
-- [5. Profile presentation and authenticity](#5-profile-presentation-and-authenticity)
-- [6. Monetisation and the free experience](#6-monetisation-and-the-free-experience)
-- [7. Passing on profiles and account deletion](#7-passing-on-profiles-and-account-deletion)
-- [8. Technical observations: scrcpy](#8-technical-observations-scrcpy)
-- [9. Comparative assessment](#9-comparative-assessment)
-- [10. What the experiment suggests](#10-what-the-experiment-suggests)
-- [11. Implications for a future dating platform](#11-implications-for-a-future-dating-platform)
-- [12. Overall conclusion](#12-overall-conclusion)
-- [Appendix A: Confirmed figures and evidence status](#appendix-a-confirmed-figures-and-evidence-status)
-- [Appendix B: Reporting principles](#appendix-b-reporting-principles)
+- [Purpose and scope](#purpose-and-scope)
+- [Methodology and limitations](methodology.md)
+- [Recorded activity and statistics](statistics.md)
+- [Platform-by-platform observations](#platform-by-platform-observations)
+- [Profile presentation and authenticity](#profile-presentation-and-authenticity)
+- [Monetisation and the free experience](#monetisation-and-the-free-experience)
+- [Passing on profiles and account deletion](#passing-on-profiles-and-account-deletion)
+- [Technical observations: scrcpy](#technical-observations-scrcpy)
+- [Comparative assessment](statistics.md#comparative-assessment)
+- [What the experiment suggests](#what-the-experiment-suggests)
+- [Implications for a future dating platform](#implications-for-a-future-dating-platform)
+- [Overall conclusion](#overall-conclusion)
+- [Confirmed figures and evidence status](statistics.md#confirmed-figures-and-evidence-status)
+- [Reporting principles](methodology.md#reporting-principles)
 
 ---
 
@@ -51,7 +65,7 @@ Across the four platforms, this gives **18 recorded Likes** and **one confirmed 
 
 > **Scope note:** This is a personal comparative case study, not a representative survey of Kenyan dating-app users or a controlled test of each platform's algorithm.
 
-## 1. Purpose and scope
+## Purpose and scope
 
 The purpose was to examine what using popular dating apps in Kenya actually feels like, rather than relying only on app-store descriptions, marketing claims or online reviews.
 
@@ -69,160 +83,22 @@ The investigation covered:
 - Screen mirroring behaviour using scrcpy.
 - Potential lessons for safer and more user-centred dating products.
 
-## 2. Methodology and limitations
+## Methodology and limitations
 
-### Locations
+See [methodology.md](methodology.md) for locations, account setup, important limitations and reporting principles.
 
-Testing and profile observations took place across Naivasha and Kiambaa / Muguga. Kiambaa and Muguga were treated as one nearby region for some observations, given their close geographic proximity. The most recent controlled comparison was focused around Kiambaa / Muguga.
+## Recorded activity
 
-### Accounts and profile consistency
+See [statistics.md](statistics.md) for final recorded figures, totals, the comparative assessment and the evidence status of each claim.
 
-- Tinder and Boo accounts were created on 22 December 2026.
-- The original Bumble account had been created in October, used for approximately one week with different photographs, and then deleted. It had no reported activity during that earlier period.
-- Bumble was restarted using the standardised photographs and biography for the comparison.
-- Tinder, Boo and the restarted Bumble account used the same baseline photographs and biography, including a photograph with the user's cat.
-- The new Bumble profile was aligned with the Tinder and Boo profile, including photograph order.
-- Pendova was added during the experiment. The available notes do not confirm that its profile setup was identical in every respect.
-- No paid features were reported as being used during the experiment.
+## Platform-by-platform observations
 
-### Important limitations
+- [4.1 Tinder](platforms/tinder.md)
+- [4.2 Bumble](platforms/bumble.md)
+- [4.3 Boo](platforms/boo.md)
+- [4.4 Pendova](platforms/pendova.md)
 
-> This was not a randomised or fully controlled experiment.
-
-The platforms may have had different account ages, exposure periods, local user populations, recommendation systems and levels of activity. The original Bumble account history also differs from the restarted account. The number of people who viewed each profile is unknown.
-
-The recorded Likes do not establish how many unique people saw the profile, how many profiles were passed, how many Likes were mutually matched, or how many interactions led to dates.
-
-The profile-quality observations are subjective. Estimates about the frequency of particular poses or photograph types were based on browsing, not a representative sample with a formal counting protocol.
-
-For these reasons, the results should be presented as first-hand observations and personal assessments, not definitive rankings of the platforms or claims about all Kenyan users.
-
-## 3. Recorded activity
-
-### Final recorded figures
-
-| Platform | Likes | Matches | Conversations / connections |
-|---|:---:|:---:|---|
-| **Tinder** | 5 | 1 confirmed | No additional total confirmed |
-| **Bumble** | 3 | Not confirmed | Not confirmed |
-| **Pendova** | 7 | 0 | No conversations |
-| **Boo** | 3 | Not confirmed | 2 conversations initiated independently of Likes |
-
-**Totals:**
-
-- **18 recorded Likes** across the four platforms.
-- **1 confirmed match**, on Tinder.
-- **2 conversations** initiated on Boo, independently of the three Likes received there.
-- **No confirmed matches or conversations** on Pendova, despite seven Likes.
-
-> Boo's two conversations must not be described as conversations resulting from its Likes. They were initiated separately.
-
-### What the numbers suggest — and what they do not
-
-Pendova recorded the highest number of Likes, at seven. Tinder followed with five. Bumble and Boo each recorded three.
-
-That makes Pendova the leader by raw Like count in this particular experiment. It does not establish that Pendova has a better algorithm, a more active user base, or a higher rate of successful dating outcomes.
-
-Similarly, Tinder's one confirmed match does not establish that it is more effective than the other platforms. The available data does not provide comparable match or conversation totals for every app.
-
-A useful next-level comparison would require exposure data, such as profile views, time active, number of profiles shown, number of Likes sent, and the number of mutually matched interactions.
-
-## 4. Platform-by-platform observations
-
-### 4.1 Tinder
-
-**Recorded activity**
-
-- 5 Likes.
-- 1 confirmed match.
-
-**Profile assessment**
-
-The user's assessment was that Tinder had more physically attractive profiles than Boo and Pendova, alongside Bumble.
-
-**Interpretation**
-
-Tinder produced a relatively high Like count in this experiment and one confirmed match. However, there is not enough information to calculate a meaningful conversion rate or determine how effectively the platform turns profile discovery into conversations.
-
-The profile-quality assessment is subjective and should be presented as such.
-
-### 4.2 Bumble
-
-**Recorded activity**
-
-- 3 Likes.
-- Match and conversation totals not confirmed.
-
-**Account history**
-
-The original Bumble account was created in October and used for about one week with different photographs. It reportedly had no activity before it was deleted. A new account was then used for the standardised comparison.
-
-**Profile assessment**
-
-The user assessed Bumble as having more physically attractive profiles than Boo and Pendova, alongside Tinder.
-
-**Interpretation**
-
-Bumble's recorded Like total was lower than Tinder's and Pendova's in this experiment. Its earlier account history makes it especially important not to treat the original and restarted accounts as one continuous controlled test.
-
-### 4.3 Boo
-
-**Recorded activity**
-
-- 3 Likes.
-- 2 conversations initiated independently of Likes.
-- A connection was also reported during the experiment; the notes do not establish whether this was separate from the two conversations.
-
-**User experience**
-
-Boo's account deletion flow involved multiple pages. The buttons were clearly labelled, so the issue was not necessarily confusing navigation. The concern was the number of steps involved before deletion could be completed.
-
-**Technical observation**
-
-When using scrcpy to mirror the Android device to a PC, Tinder and Bumble displayed normally, while Boo and Pendova displayed black screens. This may be related to screen-capture protection or compatibility, but the cause was not confirmed. A black screen alone is not evidence of a security vulnerability.
-
-**Interpretation**
-
-Boo is an important reminder that Likes alone do not capture all activity. The two independently initiated conversations are distinct from its three incoming Likes and should be reported separately.
-
-### 4.4 Pendova
-
-**Recorded activity**
-
-- 7 Likes.
-- No confirmed matches or conversations.
-
-**Premium visibility**
-
-The user observed more people displaying Premium membership on Pendova than on the other apps. This is a visual observation, not a verified comparison of subscriber rates. Visible Premium indicators do not reveal the percentage of users who pay.
-
-**Free-tier restrictions**
-
-The user encountered a swipe limit that prevented both liking and passing on profiles. In other words, the restriction affected both sides of the basic discovery action, rather than only limiting Likes.
-
-This is worth examining as a product-design and monetisation decision. The exact reset period and the full relationship between the restriction and paid plans would need to be documented before making stronger claims.
-
-**Passing on profiles**
-
-The user reported that Pendova required a reason to be selected when passing on a profile, followed by a written explanation of at least 50 characters.
-
-This creates a multi-step interaction for a basic pass action. It may collect more detailed feedback, but the purpose and use of that feedback have not been established.
-
-**Account deletion**
-
-The user described Pendova's deletion process as particularly frustrating. The reported process required selecting a reason and then providing a written explanation of at least 50 characters.
-
-This can be documented as an observed source of friction. It does not, by itself, establish the platform's intention or prove that the process is designed to prevent users from leaving.
-
-**Profile assessment**
-
-The user assessed Pendova as having fewer physically attractive profiles than Tinder and Bumble.
-
-**Interpretation**
-
-Pendova recorded the highest Like count in the experiment, but no confirmed matches or conversations, and also attracted some of the strongest usability criticisms. This contrast is one of the most interesting findings: higher engagement on one metric does not necessarily mean a better overall user experience.
-
-## 5. Profile presentation and authenticity
+## Profile presentation and authenticity
 
 A recurring theme during browsing was the way users present themselves through photographs.
 
@@ -259,7 +135,7 @@ The user also noticed profiles featuring beach trips, expensive-looking accommod
 
 This raises a broader question about aspirational presentation and the role of perceived wealth or lifestyle in dating. Photographs of expensive-looking experiences do not establish a person's actual income or financial circumstances.
 
-## 6. Monetisation and the free experience
+## Monetisation and the free experience
 
 The experiment surfaced several areas where the free experience and paid features deserve closer examination.
 
@@ -287,7 +163,7 @@ The experiment does not establish which platform offers the best value for money
 
 A useful consumer-focused comparison would look at what each paid tier actually unlocks, what remains available for free, and whether the paid features materially improve the user's ability to make meaningful connections.
 
-## 7. Passing on profiles and account deletion
+## Passing on profiles and account deletion
 
 The ability to reject a profile and the ability to leave a platform are both parts of user autonomy.
 
@@ -312,7 +188,7 @@ Account deletion should be secure and deliberate, but the process should also be
 
 The investigation cannot establish whether any app intended to discourage deletion. That would require further evidence, such as repeatable tests, documented interface flows, policy disclosures or statements from the companies.
 
-## 8. Technical observations: scrcpy
+## Technical observations: scrcpy
 
 The user used scrcpy to mirror and control an Android device from a PC.
 
@@ -329,24 +205,11 @@ One possible explanation is that Boo and Pendova use Android screen-capture rest
 
 Any further security testing should be limited to accounts and systems the tester is authorised to assess. A legitimate bug-bounty finding would need to demonstrate an in-scope security impact, not merely an inability to mirror an app's screen.
 
-## 9. Comparative assessment
+## Comparative assessment
 
-The following is a summary of the user's experience, not an objective ranking of the platforms.
+See [statistics.md](statistics.md#comparative-assessment) for the full side-by-side comparison.
 
-| Dimension | Tinder | Bumble | Boo | Pendova |
-|---|:---:|:---:|:---:|:---:|
-| **Recorded Likes** | 5 | 3 | 3 | 7 |
-| **Confirmed matches** | 1 | Not confirmed | Not confirmed | 0 |
-| **Independently initiated conversations** | Not confirmed | Not confirmed | 2 | None |
-| **Profile attractiveness assessment** | Higher | Higher | Lower | Lower |
-| **Visible Premium membership** | No comparative count | No comparative count | No comparative count | Appeared higher |
-| **Notable free-tier restriction** | Not established in notes | Not established in notes | Not established in notes | Swipe limit affected Likes and Passes |
-| **Deletion experience** | Described as frustrating; details not recorded | Described as frustrating; details not recorded | Multiple pages | Mandatory reason and 50-character explanation |
-| **scrcpy display** | Normal | Normal | Black screen | Black screen |
-
-“Higher” and “Lower” in the profile-attractiveness row refer only to the user's personal assessment during this experiment.
-
-## 10. What the experiment suggests
+## What the experiment suggests
 
 The strongest finding is not that one app is definitively better than the others. It is that the platforms appear to differ across several dimensions that users often treat as if they were one thing.
 
@@ -370,7 +233,7 @@ More visible Premium memberships may indicate stronger paid-feature visibility o
 
 Passing on profiles and deleting an account should be straightforward. Platforms may collect feedback or require confirmation, but those processes should be proportionate and transparent.
 
-## 11. Implications for a future dating platform
+## Implications for a future dating platform
 
 The findings suggest several product principles worth considering for Stack Trace or any future dating platform.
 
@@ -385,7 +248,7 @@ The findings suggest several product principles worth considering for Stack Trac
 
 These are product hypotheses informed by a small first-hand investigation. They should be validated with more users before being treated as established market requirements.
 
-## 12. Overall conclusion
+## Overall conclusion
 
 The four platforms demonstrate that engagement, perceived profile quality, meaningful interaction and user experience are not the same thing.
 
@@ -403,34 +266,4 @@ That is the question this investigation raises—and the standard a better datin
 
 ---
 
-## Appendix A: Confirmed figures and evidence status
-
-| Claim | Status |
-|---|---|
-| Tinder recorded 5 Likes and 1 match | **User-reported figure** |
-| Bumble recorded 3 Likes | **User-reported figure** |
-| Pendova recorded 7 Likes and no confirmed matches or conversations | **User-reported figure** |
-| Boo recorded 3 Likes | **User-reported figure** |
-| Boo had 2 conversations initiated independently of Likes | **User clarification** |
-| Pendova appeared to show more Premium users | **User's visual observation**; not a subscriber-rate measurement |
-| Tinder and Bumble had more physically attractive profiles | **User's subjective assessment** |
-| Pendova required a selected reason and a 50-character written explanation when passing | **User-reported experience** |
-| Boo used a multi-page deletion flow with clearly labelled buttons | **User-reported experience** |
-| Boo and Pendova showed black screens in scrcpy; Tinder and Bumble displayed normally | **User-reported technical observation** |
-| A noticeable majority of profiles used duck-face poses | **User's observation**; not a representative statistic |
-| A noticeable majority of profiles had two or more butt-focused photographs | **User's observation**; not a representative statistic |
-
-## Appendix B: Reporting principles
-
-When publishing or presenting this investigation:
-
-- Label first-hand observations as observations.
-- Label personal judgements as assessments.
-- Label untested explanations as hypotheses.
-- Do not claim to know how an app's recommendation algorithm works without evidence.
-- Do not infer a person's income, intentions or identity from profile photographs.
-- Do not label a photograph AI-generated without adequate evidence.
-- Do not treat visible Premium badges as a measure of total paying users.
-- Do not describe deletion friction as deliberate retention manipulation unless further evidence supports that conclusion.
-- Avoid identifying ordinary users or publishing their profile photographs without consent.
-- Preserve screenshots and dates where available, while protecting other users' personal information.
+[Back to experiment README](README.md) · [Back to randombs](../../README.md)
