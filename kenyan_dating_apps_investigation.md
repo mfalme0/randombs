@@ -4,7 +4,7 @@
 |---|---|
 | **Platforms** | Tinder, Bumble, Boo and Pendova |
 | **Experiment period** | December 2026 |
-| **Locations** | Naivasha and the Kikuyu area, with the most recent comparison focused around Kiambaa / Muguga |
+| **Locations** | Naivasha and Kiambaa / Muguga |
 | **Status** | Experiment concluded |
 | **Prepared** | 28 December 2026 |
 
@@ -73,7 +73,7 @@ The investigation covered:
 
 ### Locations
 
-Testing and profile observations took place across Naivasha and the Kikuyu area. Kikuyu, Kiambaa and Muguga were treated as one nearby region for some observations, given their close geographic proximity. The most recent controlled comparison was focused around Kiambaa / Muguga.
+Testing and profile observations took place across Naivasha and Kiambaa / Muguga. Kiambaa and Muguga were treated as one nearby region for some observations, given their close geographic proximity. The most recent controlled comparison was focused around Kiambaa / Muguga.
 
 ### Accounts and profile consistency
 
@@ -228,7 +228,7 @@ A recurring theme during browsing was the way users present themselves through p
 
 ### AI-generated or AI-altered photographs
 
-The user repeatedly encountered profile photographs that appeared to be AI-generated or heavily AI-enhanced across the four apps and across two locations, Naivasha and Kikuyu.
+The user repeatedly encountered profile photographs that appeared to be AI-generated or heavily AI-enhanced across the four apps and across two locations, Naivasha and Kiambaa / Muguga.
 
 This raises questions about authenticity and verification:
 
