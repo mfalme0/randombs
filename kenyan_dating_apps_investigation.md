@@ -1,10 +1,32 @@
 # Kenya's Dating Apps: A First-Hand Investigation
 
-**Platforms:** Tinder, Bumble, Boo and Pendova  
-**Experiment period:** December 2026  
-**Locations:** Naivasha and the Kikuyu area, with the most recent comparison focused around Kiambaa / Muguga  
-**Status:** Experiment concluded  
-**Prepared:** 28 December 2026
+| | |
+|---|---|
+| **Platforms** | Tinder, Bumble, Boo and Pendova |
+| **Experiment period** | December 2026 |
+| **Locations** | Naivasha and the Kikuyu area, with the most recent comparison focused around Kiambaa / Muguga |
+| **Status** | Experiment concluded |
+| **Prepared** | 28 December 2026 |
+
+---
+
+## Contents
+
+- [Executive summary](#executive-summary)
+- [1. Purpose and scope](#1-purpose-and-scope)
+- [2. Methodology and limitations](#2-methodology-and-limitations)
+- [3. Recorded activity](#3-recorded-activity)
+- [4. Platform-by-platform observations](#4-platform-by-platform-observations)
+- [5. Profile presentation and authenticity](#5-profile-presentation-and-authenticity)
+- [6. Monetisation and the free experience](#6-monetisation-and-the-free-experience)
+- [7. Passing on profiles and account deletion](#7-passing-on-profiles-and-account-deletion)
+- [8. Technical observations: scrcpy](#8-technical-observations-scrcpy)
+- [9. Comparative assessment](#9-comparative-assessment)
+- [10. What the experiment suggests](#10-what-the-experiment-suggests)
+- [11. Implications for a future dating platform](#11-implications-for-a-future-dating-platform)
+- [12. Overall conclusion](#12-overall-conclusion)
+- [Appendix A: Confirmed figures and evidence status](#appendix-a-confirmed-figures-and-evidence-status)
+- [Appendix B: Reporting principles](#appendix-b-reporting-principles)
 
 ---
 
@@ -17,17 +39,17 @@ The experiment looked beyond the number of Likes received. It also considered pr
 The final recorded Like totals were:
 
 | Platform | Likes received | Confirmed matches | Other interactions |
-|---|---:|---:|---|
-| Tinder | 5 | 1 | No additional conversation total confirmed |
-| Bumble | 3 | Not confirmed | Not confirmed |
-| Pendova | 7 | 0 | No conversations |
-| Boo | 3 | Not confirmed | 2 conversations initiated independently of Likes |
+|---|:---:|:---:|---|
+| **Tinder** | 5 | 1 | No additional conversation total confirmed |
+| **Bumble** | 3 | Not confirmed | Not confirmed |
+| **Pendova** | 7 | 0 | No conversations |
+| **Boo** | 3 | Not confirmed | 2 conversations initiated independently of Likes |
 
 Across the four platforms, this gives **18 recorded Likes** and **one confirmed match**, on Tinder. Pendova recorded the most Likes but no confirmed matches or conversations. Boo also had two conversations initiated independently of its incoming Likes. These figures should not be combined into a single “success” count: Likes, matches, connections and conversations measure different things.
 
-The main impression from the experiment is that engagement, perceived profile quality, meaningful interaction and user experience are not the same thing. Pendova recorded the most Likes, while Tinder and Bumble were assessed as having more physically attractive profiles. Boo generated two independently initiated conversations. Each platform presented different strengths and frustrations.
+> The main impression from the experiment is that engagement, perceived profile quality, meaningful interaction and user experience are not the same thing. Pendova recorded the most Likes, while Tinder and Bumble were assessed as having more physically attractive profiles. Boo generated two independently initiated conversations. Each platform presented different strengths and frustrations.
 
-This is a personal comparative case study, not a representative survey of Kenyan dating-app users or a controlled test of each platform's algorithm.
+> **Scope note:** This is a personal comparative case study, not a representative survey of Kenyan dating-app users or a controlled test of each platform's algorithm.
 
 ## 1. Purpose and scope
 
@@ -65,7 +87,7 @@ Testing and profile observations took place across Naivasha and the Kikuyu area.
 
 ### Important limitations
 
-This was not a randomised or fully controlled experiment.
+> This was not a randomised or fully controlled experiment.
 
 The platforms may have had different account ages, exposure periods, local user populations, recommendation systems and levels of activity. The original Bumble account history also differs from the restarted account. The number of people who viewed each profile is unknown.
 
@@ -80,19 +102,20 @@ For these reasons, the results should be presented as first-hand observations an
 ### Final recorded figures
 
 | Platform | Likes | Matches | Conversations / connections |
-|---|---:|---:|---|
-| Tinder | 5 | 1 confirmed | No additional total confirmed |
-| Bumble | 3 | Not confirmed | Not confirmed |
-| Pendova | 7 | 0 | No conversations |
-| Boo | 3 | Not confirmed | 2 conversations initiated independently of Likes |
+|---|:---:|:---:|---|
+| **Tinder** | 5 | 1 confirmed | No additional total confirmed |
+| **Bumble** | 3 | Not confirmed | Not confirmed |
+| **Pendova** | 7 | 0 | No conversations |
+| **Boo** | 3 | Not confirmed | 2 conversations initiated independently of Likes |
 
 **Totals:**
-- 18 recorded Likes across the four platforms.
-- 1 confirmed match, on Tinder.
-- 2 conversations initiated on Boo, independently of the three Likes received there.
-- No confirmed matches or conversations on Pendova, despite seven Likes.
 
-Boo's two conversations must not be described as conversations resulting from its Likes. They were initiated separately.
+- **18 recorded Likes** across the four platforms.
+- **1 confirmed match**, on Tinder.
+- **2 conversations** initiated on Boo, independently of the three Likes received there.
+- **No confirmed matches or conversations** on Pendova, despite seven Likes.
+
+> Boo's two conversations must not be described as conversations resulting from its Likes. They were initiated separately.
 
 ### What the numbers suggest — and what they do not
 
@@ -109,6 +132,7 @@ A useful next-level comparison would require exposure data, such as profile view
 ### 4.1 Tinder
 
 **Recorded activity**
+
 - 5 Likes.
 - 1 confirmed match.
 
@@ -125,6 +149,7 @@ The profile-quality assessment is subjective and should be presented as such.
 ### 4.2 Bumble
 
 **Recorded activity**
+
 - 3 Likes.
 - Match and conversation totals not confirmed.
 
@@ -143,6 +168,7 @@ Bumble's recorded Like total was lower than Tinder's and Pendova's in this exper
 ### 4.3 Boo
 
 **Recorded activity**
+
 - 3 Likes.
 - 2 conversations initiated independently of Likes.
 - A connection was also reported during the experiment; the notes do not establish whether this was separate from the two conversations.
@@ -162,6 +188,7 @@ Boo is an important reminder that Likes alone do not capture all activity. The t
 ### 4.4 Pendova
 
 **Recorded activity**
+
 - 7 Likes.
 - No confirmed matches or conversations.
 
@@ -247,6 +274,7 @@ This is worth recording, but it is not a subscriber-rate comparison. The apps ma
 Pendova's swipe limit affected both Likes and Passes. This is a notable design choice because passing on a profile is part of ordinary discovery, not simply an optional premium interaction.
 
 A fair comparison would need to document:
+
 - The number of free actions allowed.
 - Whether Likes and Passes share the same allowance.
 - When the allowance resets.
@@ -289,14 +317,15 @@ The investigation cannot establish whether any app intended to discourage deleti
 The user used scrcpy to mirror and control an Android device from a PC.
 
 Observed behaviour:
-- Tinder displayed normally.
-- Bumble displayed normally.
-- Boo displayed a black screen.
-- Pendova displayed a black screen.
+
+- **Tinder:** displayed normally.
+- **Bumble:** displayed normally.
+- **Boo:** displayed a black screen.
+- **Pendova:** displayed a black screen.
 
 One possible explanation is that Boo and Pendova use Android screen-capture restrictions such as secure-window flags. A compatibility issue is another possibility. The cause was not verified.
 
-This behaviour should not be described as a confirmed security vulnerability. It may be a deliberate privacy or content-protection measure.
+> This behaviour should not be described as a confirmed security vulnerability. It may be a deliberate privacy or content-protection measure.
 
 Any further security testing should be limited to accounts and systems the tester is authorised to assess. A legitimate bug-bounty finding would need to demonstrate an in-scope security impact, not merely an inability to mirror an app's screen.
 
@@ -305,15 +334,15 @@ Any further security testing should be limited to accounts and systems the teste
 The following is a summary of the user's experience, not an objective ranking of the platforms.
 
 | Dimension | Tinder | Bumble | Boo | Pendova |
-|---|---|---|---|---|
-| Recorded Likes | 5 | 3 | 3 | 7 |
-| Confirmed matches | 1 | Not confirmed | Not confirmed | 0 |
-| Independently initiated conversations | Not confirmed | Not confirmed | 2 | None |
-| Profile attractiveness assessment | Higher | Higher | Lower | Lower |
-| Visible Premium membership | No comparative count | No comparative count | No comparative count | Appeared higher |
-| Notable free-tier restriction | Not established in notes | Not established in notes | Not established in notes | Swipe limit affected Likes and Passes |
-| Deletion experience | Described as frustrating; details not recorded | Described as frustrating; details not recorded | Multiple pages | Mandatory reason and 50-character explanation |
-| scrcpy display | Normal | Normal | Black screen | Black screen |
+|---|:---:|:---:|:---:|:---:|
+| **Recorded Likes** | 5 | 3 | 3 | 7 |
+| **Confirmed matches** | 1 | Not confirmed | Not confirmed | 0 |
+| **Independently initiated conversations** | Not confirmed | Not confirmed | 2 | None |
+| **Profile attractiveness assessment** | Higher | Higher | Lower | Lower |
+| **Visible Premium membership** | No comparative count | No comparative count | No comparative count | Appeared higher |
+| **Notable free-tier restriction** | Not established in notes | Not established in notes | Not established in notes | Swipe limit affected Likes and Passes |
+| **Deletion experience** | Described as frustrating; details not recorded | Described as frustrating; details not recorded | Multiple pages | Mandatory reason and 50-character explanation |
+| **scrcpy display** | Normal | Normal | Black screen | Black screen |
 
 “Higher” and “Lower” in the profile-attractiveness row refer only to the user's personal assessment during this experiment.
 
@@ -368,7 +397,7 @@ The most useful question is therefore not simply, “Which app got the most Like
 
 It is:
 
-**Which platform gives people the best overall experience of discovering others, expressing interest, starting conversations, staying safe, and remaining in control of their own accounts?**
+> **Which platform gives people the best overall experience of discovering others, expressing interest, starting conversations, staying safe, and remaining in control of their own accounts?**
 
 That is the question this investigation raises—and the standard a better dating platform should try to meet.
 
@@ -378,18 +407,18 @@ That is the question this investigation raises—and the standard a better datin
 
 | Claim | Status |
 |---|---|
-| Tinder recorded 5 Likes and 1 match | User-reported figure |
-| Bumble recorded 3 Likes | User-reported figure |
-| Pendova recorded 7 Likes and no confirmed matches or conversations | User-reported figure |
-| Boo recorded 3 Likes | User-reported figure |
-| Boo had 2 conversations initiated independently of Likes | User clarification |
-| Pendova appeared to show more Premium users | User's visual observation; not a subscriber-rate measurement |
-| Tinder and Bumble had more physically attractive profiles | User's subjective assessment |
-| Pendova required a selected reason and a 50-character written explanation when passing | User-reported experience |
-| Boo used a multi-page deletion flow with clearly labelled buttons | User-reported experience |
-| Boo and Pendova showed black screens in scrcpy; Tinder and Bumble displayed normally | User-reported technical observation |
-| A noticeable majority of profiles used duck-face poses | User's observation; not a representative statistic |
-| A noticeable majority of profiles had two or more butt-focused photographs | User's observation; not a representative statistic |
+| Tinder recorded 5 Likes and 1 match | **User-reported figure** |
+| Bumble recorded 3 Likes | **User-reported figure** |
+| Pendova recorded 7 Likes and no confirmed matches or conversations | **User-reported figure** |
+| Boo recorded 3 Likes | **User-reported figure** |
+| Boo had 2 conversations initiated independently of Likes | **User clarification** |
+| Pendova appeared to show more Premium users | **User's visual observation**; not a subscriber-rate measurement |
+| Tinder and Bumble had more physically attractive profiles | **User's subjective assessment** |
+| Pendova required a selected reason and a 50-character written explanation when passing | **User-reported experience** |
+| Boo used a multi-page deletion flow with clearly labelled buttons | **User-reported experience** |
+| Boo and Pendova showed black screens in scrcpy; Tinder and Bumble displayed normally | **User-reported technical observation** |
+| A noticeable majority of profiles used duck-face poses | **User's observation**; not a representative statistic |
+| A noticeable majority of profiles had two or more butt-focused photographs | **User's observation**; not a representative statistic |
 
 ## Appendix B: Reporting principles
 
