@@ -27,6 +27,7 @@ platforms:
 ## Contents
 
 - [Executive summary](#executive-summary)
+- [Sign-up screens](#sign-up-screens)
 - [Purpose and scope](#purpose-and-scope)
 - [Methodology and limitations](methodology.md)
 - [Recorded activity and statistics](statistics.md)
@@ -64,6 +65,14 @@ Across the four platforms, this gives **18 recorded Likes** and **one confirmed 
 > The main impression from the experiment is that engagement, perceived profile quality, meaningful interaction and user experience are not the same thing. Pendova recorded the most Likes, while Tinder and Bumble were assessed as having more physically attractive profiles. Boo generated two independently initiated conversations. Each platform presented different strengths and frustrations.
 
 > **Scope note:** This is a personal comparative case study, not a representative survey of Kenyan dating-app users or a controlled test of each platform's algorithm.
+
+## Sign-up screens
+
+Screenshots captured during sign-up for Boo, Tinder and Bumble. Pendova is not shown here.
+
+| Boo | Tinder | Bumble |
+|:---:|:---:|:---:|
+| <img src="boo.png" alt="Boo sign-up screen" width="220"> | <img src="tinder.png" alt="Tinder sign-up screen" width="220"> | <img src="bumble.png" alt="Bumble sign-up screen" width="220"> |
 
 ## Purpose and scope
 
@@ -202,6 +211,8 @@ Observed behaviour:
 - **Bumble:** displayed normally.
 - **Boo:** displayed a black screen.
 - **Pendova:** displayed a black screen.
+
+![Pendova displayed through scrcpy (black screen)](pendova-scrcpy.png)
 
 One possible explanation is that Boo and Pendova use Android screen-capture restrictions such as secure-window flags. A compatibility issue is another possibility. The cause was not verified.
 

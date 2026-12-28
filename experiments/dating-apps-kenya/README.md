@@ -28,4 +28,6 @@ platforms:
 | [platforms/boo.md](platforms/boo.md) | Boo observations |
 | [platforms/pendova.md](platforms/pendova.md) | Pendova observations |
 
+Sign-up screenshots for Boo, Tinder and Bumble, plus the Pendova scrcpy capture, are embedded in [investigation.md](investigation.md).
+
 [Back to randombs](../../README.md)

@@ -28,9 +28,6 @@ The user encountered a swipe limit that prevented both liking and passing on pro
 
 This is worth examining as a product-design and monetisation decision. The exact reset period and the full relationship between the restriction and paid plans would need to be documented before making stronger claims.
 
-## Passing on profiles
-
-No mandatory reason or written explanation for passing on a profile was confirmed during the investigation.
 
 ## Account deletion
 
