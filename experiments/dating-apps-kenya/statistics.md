@@ -22,16 +22,17 @@ tags:
 
 | Platform | Likes | Matches | Conversations / connections |
 |---|:---:|:---:|---|
-| **Tinder** | 5 | 1 confirmed | No additional total confirmed |
+| **Tinder** | 5 | 1 | No conversations |
 | **Bumble** | 3 | 0 | No conversations |
 | **Pendova** | 7 | 0 | No conversations |
-| **Boo** | 3 | Not confirmed | 2 conversations initiated independently of Likes |
+| **Boo** | 3 | 1 | 2 conversations initiated independently of Likes |
 
 **Totals:**
 
 - **18 recorded Likes** across the four platforms.
-- **1 confirmed match**, on Tinder.
-- **2 conversations** initiated on Boo, independently of the three Likes received there.
+- **2 confirmed matches**: 1 on Tinder and 1 on Boo.
+- **2 conversations** on Boo, initiated independently of Likes.
+- **No conversations** on Tinder, Bumble or Pendova.
 - **No matches and no conversations** on Bumble or Pendova, despite three Likes on Bumble and seven on Pendova.
 - **1 additional connection reported on Boo**; the notes do not establish whether it was separate from the two conversations, so it is not counted as a third conversation or an additional match.
 
@@ -47,7 +48,7 @@ Pendova recorded the highest number of Likes, at seven. Tinder followed with fiv
 
 That makes Pendova the leader by raw Like count in this particular experiment. It does not establish that Pendova has a better algorithm, a more active user base, or a higher rate of successful dating outcomes.
 
-Similarly, Tinder's one confirmed match does not establish that it is more effective than the other platforms. Boo's match total and Tinder's conversation total were not recorded, so comparable figures are not available for every app.
+Similarly, Tinder's one confirmed match and Boo's one match do not establish that either is more effective than the other platforms. The experiment did not record a full breakdown of how Boo's match and conversations relate to each other, so comparable outcome figures are not available for every app.
 
 No match conversion rates are calculated here: the number of outgoing Likes and profile exposures was not recorded.
 
@@ -60,8 +61,8 @@ The following is a summary of the user's experience, not an objective ranking of
 | Dimension | Tinder | Bumble | Boo | Pendova |
 |---|:---:|:---:|:---:|:---:|
 | **Recorded Likes** | 5 | 3 | 3 | 7 |
-| **Confirmed matches** | 1 | 0 | Not confirmed | 0 |
-| **Independently initiated conversations** | Not confirmed | None | 2 | None |
+| **Confirmed matches** | 1 | 0 | 1 | 0 |
+| **Independently initiated conversations** | None | None | 2 | None |
 | **Incoming likes visibility** | Age shown | Blur + recently online | Name shown | Face in notification; blurred in app |
 | **Profile attractiveness assessment** | More attractive | More attractive | Average | Average |
 | **Visible Premium membership** | No comparative count | No comparative count | No comparative count | Appeared higher |
@@ -76,10 +77,10 @@ The following is a summary of the user's experience, not an objective ranking of
 
 | Claim | Status |
 |---|---|
-| Tinder recorded 5 Likes and 1 match | **User-reported figure** |
+| Tinder recorded 5 Likes, 1 match and no conversations | **User-reported figure** |
 | Bumble recorded 3 Likes and no matches or conversations | **User-reported figure** |
 | Pendova recorded 7 Likes and no matches or conversations | **User-reported figure** |
-| Boo recorded 3 Likes | **User-reported figure** |
+| Boo recorded 3 Likes and 1 match | **User-reported figure** |
 | Boo had 2 conversations initiated independently of Likes | **User clarification** |
 | Boo had 1 additional connection reported, relationship to conversations unclear | **User clarification** |
 | All four accounts shared the same name, age and photographs | **User-reported methodology** |

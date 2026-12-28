@@ -30,6 +30,7 @@ Boo requires account verification before chatting, using a selfie compared again
 ### Recorded activity
 
 - **3 Likes.**
+- **1 match.**
 - **2 conversations initiated independently of Likes.**
 - **1 additional connection reported** during the experiment; the notes do not establish whether it was separate from the two conversations, so it is not counted as a third conversation or an additional match.
 
@@ -58,7 +59,7 @@ Boo requires account verification before chatting, using a selfie compared again
 
 ## Interpretation
 
-Boo is an important reminder that Likes alone do not capture all activity. The two independently initiated conversations are distinct from its three incoming Likes and should be reported separately. Its personality-matching premise and community features distinguish it from the swipe-first apps, but the multi-page deletion flow and finite swipes were the more memorable parts of the user experience.
+Boo is an important reminder that Likes alone do not capture all activity. Its one match and two independently initiated conversations are distinct from its three incoming Likes and should be reported separately. Its personality-matching premise and community features distinguish it from the swipe-first apps, but the multi-page deletion flow and finite swipes were the more memorable parts of the user experience.
 
 > [!IMPORTANT]
 > **Privacy:** No screenshots of other users' profiles, names or messages are published here. Future screenshots of in-app processes will be shared only with identifying details removed.

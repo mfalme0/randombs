@@ -27,7 +27,7 @@ tags:
 | **Status** | Experiment concluded |
 | **Prepared** | 28 December 2026 |
 
-> **At a glance:** 18 recorded Likes · 1 confirmed match · 2 independently initiated Boo conversations · 4 platforms tested
+> **At a glance:** 18 recorded Likes · 2 confirmed matches · 2 Boo conversations · 4 platforms tested
 
 ---
 
@@ -64,12 +64,12 @@ The final recorded Like totals were:
 
 | Platform | Likes received | Confirmed matches | Other interactions |
 |---|:---:|:---:|---|
-| **Tinder** | 5 | 1 | No additional conversation total confirmed |
+| **Tinder** | 5 | 1 | No conversations |
 | **Bumble** | 3 | 0 | No conversations |
 | **Pendova** | 7 | 0 | No conversations |
-| **Boo** | 3 | Not confirmed | 2 conversations initiated independently of Likes; 1 additional connection reported, relationship to those conversations unclear |
+| **Boo** | 3 | 1 | 2 conversations initiated independently of Likes; 1 additional connection reported, relationship to those conversations unclear |
 
-Across the four platforms, this gives **18 recorded Likes** and **one confirmed match**, on Tinder. Pendova recorded the most Likes but no matches or conversations, and Bumble also had no matches or conversations. Boo had two conversations initiated independently of its incoming Likes. These figures should not be combined into a single “success” count: Likes, matches, connections and conversations measure different things.
+Across the four platforms, this gives **18 recorded Likes** and **2 confirmed matches**: 1 on Tinder and 1 on Boo. Boo also had two conversations initiated independently of its incoming Likes. Tinder, Bumble and Pendova had no conversations. Pendova recorded the most Likes but no matches or conversations, and Bumble also had no matches or conversations. These figures should not be combined into a single “success” count: Likes, matches, connections and conversations measure different things.
 
 > [!TIP]
 > **The main impression:** Engagement, perceived profile quality, meaningful interaction and user experience are not the same thing. Pendova recorded the most Likes, while Tinder and Bumble were assessed as having more physically attractive profiles and Boo and Pendova as average — the main point was that there were more attractive people on Tinder and Bumble. Boo generated two independently initiated conversations. Each platform presented different strengths and frustrations.
@@ -121,7 +121,7 @@ See [statistics.md](statistics.md) for final recorded figures, totals, the compa
 |---|---|
 | [4.1 Tinder](platforms/tinder.md) | Likes, 1 match, incoming-like visibility, attractive profile pool, deletion |
 | [4.2 Bumble](platforms/bumble.md) | Likes, blurred incoming likes, attractive profile pool, deletion |
-| [4.3 Boo](platforms/boo.md) | Likes, 2 conversations, finite swipes, passing prompt, deletion |
+| [4.3 Boo](platforms/boo.md) | Likes, 1 match, 2 conversations, finite swipes, passing prompt, deletion |
 | [4.4 Pendova](platforms/pendova.md) | 7 Likes, face in like notifications, swipe limit, deletion |
 
 ## Incoming likes and subscription prompts
@@ -271,7 +271,7 @@ The user preferred the profile pool on Tinder and Bumble, where there were more 
 
 ### Likes are not conversations
 
-Pendova recorded seven Likes with no matches or conversations, and Bumble recorded three Likes with no matches or conversations, while Boo recorded three Likes and two conversations initiated independently of those Likes. A platform's usefulness cannot be judged from incoming Likes alone.
+Pendova recorded seven Likes with no matches or conversations, and Bumble recorded three Likes with no matches or conversations, while Boo recorded three Likes, one match and two conversations initiated independently of those Likes. Tinder recorded five Likes and one match, with no conversations. A platform's usefulness cannot be judged from incoming Likes alone.
 
 ### Engagement is not satisfaction
 
@@ -304,7 +304,7 @@ These are product hypotheses informed by a small first-hand investigation. They 
 
 The four platforms demonstrate that engagement, perceived profile quality, meaningful interaction and user experience are not the same thing.
 
-Pendova recorded the most Likes, but no matches or conversations, and Bumble also recorded no matches or conversations. Tinder and Bumble were assessed as having more physically attractive profiles, with Boo and Pendova assessed as average — the main point was that there were more attractive people on Tinder and Bumble. Boo produced two conversations initiated independently of incoming Likes. Pendova's mandatory explanation and Boo's multi-page flow stood out for different kinds of deletion friction, while Tinder and Bumble had short, clear deletion flows.
+Pendova recorded the most Likes, but no matches or conversations, and Bumble also recorded no matches or conversations. Tinder and Bumble were assessed as having more physically attractive profiles, with Boo and Pendova assessed as average — the main point was that there were more attractive people on Tinder and Bumble. Boo produced one match and two conversations initiated independently of incoming Likes, while Tinder had one match and no conversations. Pendova's mandatory explanation and Boo's multi-page flow stood out for different kinds of deletion friction, while Tinder and Bumble had short, clear deletion flows.
 
 None of these observations is enough to declare a universal winner. The experiment was limited in duration, geography, sample size and exposure data. Nevertheless, it provides a useful first-hand account of how these apps behaved for one user in the Kenyan market during December 2026.
 

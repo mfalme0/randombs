@@ -32,7 +32,7 @@ Seeing everyone who has already liked you is a paid feature: the Likes You grid 
 
 - **5 Likes.**
 - **1 confirmed match.**
-- No additional conversation total confirmed.
+- **No conversations.**
 
 ### Incoming likes
 
@@ -49,7 +49,7 @@ Seeing everyone who has already liked you is a paid feature: the Likes You grid 
 
 ## Interpretation
 
-Tinder produced a relatively high Like count in this experiment and one confirmed match. However, there is not enough information to calculate a meaningful conversion rate or determine how effectively the platform turns profile discovery into conversations.
+Tinder produced a relatively high Like count in this experiment and one confirmed match, but no conversations resulted. There is not enough information to calculate a meaningful conversion rate or determine how effectively the platform turns profile discovery into conversations.
 
 The profile-quality assessment is subjective and should be presented as such. The deletion flow, on the other hand, is a concrete usability observation: short, clear and with a deliberate confirmation step, without forcing the user to justify leaving.
 
