@@ -93,8 +93,6 @@ Screenshots captured during sign-up for Boo, Tinder and Bumble. Pendova is not s
 
 The purpose was to examine what using popular dating apps in Kenya actually feels like, rather than relying only on app-store descriptions, marketing claims or online reviews.
 
-The investigation was also intended to inform a possible future dating platform, Stack Trace. However, the findings are useful as a standalone examination of the existing apps and should not be treated simply as an advertisement for a proposed competitor.
-
 The investigation covered:
 
 - Initial activity and incoming Likes.
@@ -287,7 +285,7 @@ Passing on profiles and deleting an account should be straightforward. Tinder an
 
 ## Implications for a future dating platform
 
-The findings suggest several product principles worth considering for Stack Trace or any future dating platform.
+The findings suggest several product principles worth considering for any future dating platform.
 
 1. **Do not restrict the ability to pass.** Users should be able to decline a profile without being forced to spend a limited Like allowance.
 2. **Make incoming interest transparent.** Explain clearly what users can see for free and what requires payment.
